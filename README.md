@@ -81,7 +81,7 @@
 <details>
 <summary><strong>View 6 most recently updated public repositories (auto-synced daily)</strong></summary>
 
-- **[PingHR](https://frontend-vert-chi-87.vercel.app)** (`Python` · updated `2026-12-14`) · [Live Demo](https://frontend-vert-chi-87.vercel.app) · [Repo](https://github.com/AKHXI1/PingHR)
+- **[PingHR](https://frontend-vert-chi-87.vercel.app)** (`Python` · updated `2026-12-15`) · [Live Demo](https://frontend-vert-chi-87.vercel.app) · [Repo](https://github.com/AKHXI1/PingHR)
 - **[portfolio](https://github.com/AKHXI1/portfolio)** (`TypeScript` · updated `2026-11-28`) · [Repo](https://github.com/AKHXI1/portfolio)
 - **[wedding-invitation-](https://wedding-invitation-tan-seven.vercel.app)** (`CSS` · updated `2026-11-28`) · [Live Demo](https://wedding-invitation-tan-seven.vercel.app) · [Repo](https://github.com/AKHXI1/wedding-invitation-)
 - **[Brio---your_pc_companion](https://github.com/AKHXI1/Brio---your_pc_companion)** (`JavaScript` · updated `2026-11-26`) · [Repo](https://github.com/AKHXI1/Brio---your_pc_companion)
